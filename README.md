@@ -13,6 +13,7 @@ I help product teams ship faster without compromising quality, by combining soli
 
 ## 🏆 Highlights
 
+- **0 to 80% automation coverage in one year** at Datanumia: built the test automation from scratch, with 300+ automated tests
 - **~40% less script-writing time** at Europcar by bringing GitHub Copilot and Claude into daily test automation
 - **More stable E2E runs** thanks to API mocking with WireMock in CI pipelines
 - **Shift-left testing**: automated tests and quality gates integrated into developers' GitLab CI pipelines
