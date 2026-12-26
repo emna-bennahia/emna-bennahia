@@ -66,7 +66,7 @@ I help product teams ship faster without compromising quality, by combining soli
 
 ## 📂 Project
 
-**[playwright-ai-agents](https://github.com/emnabn/playwright-ai-agents)**: a Playwright and TypeScript test framework where AI agents plan, write and repair tests, with human review. It covers E2E, API, network mocking and accessibility, and runs in GitHub Actions.
+**[playwright-ai-agents](https://github.com/emna-bennahia/playwright-ai-agents)**: a Playwright and TypeScript test framework where AI agents plan, write and repair tests, with human review. It covers E2E, API, network mocking and accessibility, and runs in GitHub Actions.
 
 ## 📜 Certifications
 
